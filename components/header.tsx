@@ -75,7 +75,7 @@ export function Header() {
             href="/contact"
             className="text-sm font-medium hover:text-primary transition-colors"
           >
-            Contact
+            Contact us
           </Link>
         </nav>
 

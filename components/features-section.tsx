@@ -37,7 +37,7 @@ export function FeaturesSection() {
       <div className="container">
         <div className="prose-width text-center mb-16">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl mb-4 text-balance">
-            Why Choose Our Datasets
+            Why you Choose Our Datasets
           </h2>
           <p className="text-lg text-muted-foreground leading-relaxed text-pretty">
             Everything you need for successful AI training

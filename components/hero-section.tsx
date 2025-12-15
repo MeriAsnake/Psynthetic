@@ -77,7 +77,7 @@ export function HeroSection() {
               <h3 className="mb-2 text-lg font-semibold">Instant Access</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
                 Download immediately after purchase with comprehensive
-                documentation
+                doc
               </p>
             </div>
           </div>
